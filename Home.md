@@ -17,6 +17,8 @@ Bits : `0x1e0fffff`
 
 Value : `1 AUR` (in satoshies)
 
+ScriptPubKeyHex : `04a5814813115273a109cff99907ba4a05d951873dae7acb6c973d0c9e7c88911a3dbc9aa600deac241b91707e7b4ffb30ad91c8e56e695a1ddf318592988afe0a`
+
 Genesis block hash : `0x2a8e100939494904af825b488596ddd536b3a96226ad02e0f7ab7ae472b27a8e`
 
 Genesis merkle root : `0x8957e5e8d2f0e90c42e739ec62fcc5dd21064852da64b6528ebd46567f222169` 
