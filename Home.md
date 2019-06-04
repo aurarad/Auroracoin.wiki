@@ -39,6 +39,10 @@ Prefix ext pubkey : `0x04 0x88 0xB2 0x1E`
 
 Prefix ext secret key : `0x04 0x88 0xAD 0xE4`
 
+**Consensus**
+
+COINBASE_MATURITY{,_2} : 80
+
 **Network**
 
 Default port : `12340`
