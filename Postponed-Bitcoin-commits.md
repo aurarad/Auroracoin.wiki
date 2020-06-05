@@ -1,0 +1,4 @@
+This page lists bitcoin commits which currently can't be pulled in, because they wouldn't work in the current network.
+The commits have been put in and reverted afterwards to make sure the commit works in our code base (at that time).
+
+* commit [835ef873a44d82d7978f8a1ae27562840f0acc9f](https://github.com/aurarad/Auroracoin/commit/835ef873a44d82d7978f8a1ae27562840f0acc9f) ( Bitcoin: faf62d9415d74e69356d2b64c134184814938708 (gui: Generate bech32 addresses by default).). Reverted in commit [a642e068c6326694072bfa69cdb72e7bc48c2182](https://github.com/aurarad/Auroracoin/commit/a642e068c6326694072bfa69cdb72e7bc48c2182). Current released wallets don't support bech32 addresses.
