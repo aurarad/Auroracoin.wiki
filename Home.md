@@ -53,6 +53,7 @@ Seed nodes:
 * electrum2.auroracoin.is (104.236.13.120), offline
 * electrum3.auroracoin.is (178.62.202.79), offline
 * electrum4.auroracoin.is (178.62.5.211), offline
+
 Currently we don't have active seed nodes. Try one of the ip addresses below
 to connect to using addnode in auroracoin.conf or through the RPC interface:
 * 84.28.5.90
